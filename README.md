@@ -12,3 +12,6 @@ I am a Computer Science student and work as a systems analyst and developer at U
 
 ### 🚀 Most used languages
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jefflima11&layout=compact&theme=nightowl)
+
+
+<a href="https://git.io/streak-stats"><img src="./profile/streak.svg" alt="GitHub Streak" /></a>
